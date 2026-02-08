@@ -1,1 +1,0 @@
-A Java Swing-based desktop application for managing library operations. Features include user authentication, book inventory management (add/remove/view books), staff management, and admin controls. Uses MySQL database for persistent storage. Built with NetBeans IDE using Ant for compilation.

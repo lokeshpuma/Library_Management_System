@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output
+build/
+dist/
+*.class
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+*.log
+
+# NetBeans user-specific
+**/private.properties
+**/private.xml
+
+# Local env / secrets
+.env
+.env.*

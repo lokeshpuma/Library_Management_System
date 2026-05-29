@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Library Management System — Java Swing desktop app for books, staff, and admin management with MySQL.">
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <span class="logo">📚 LMS</span>
+      <a href="https://github.com/lokeshpuma/Library_Management_System" target="_blank" rel="noopener noreferrer" class="nav-link">View on GitHub</a>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">Desktop application</p>
+      <h1>Library Management System</h1>
+      <p class="lead">
+        A Java Swing desktop application for managing library operations — books, staff, authentication, and admin controls — backed by MySQL.
+      </p>
+      <div class="hero-actions">
+        <a href="https://github.com/lokeshpuma/Library_Management_System" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Source code</a>
+        <a href="#run-locally" class="btn btn-secondary">Run locally</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="features">
+      <h2>Features</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>User authentication</h3>
+          <p>Secure login for authorized access to the system.</p>
+        </article>
+        <article class="card">
+          <h3>Book management</h3>
+          <p>View, add, and remove books from the library inventory.</p>
+        </article>
+        <article class="card">
+          <h3>Staff management</h3>
+          <p>View staff details and add or remove staff members.</p>
+        </article>
+        <article class="card">
+          <h3>Admin panel</h3>
+          <p>Edit administrator credentials and system settings.</p>
+        </article>
+        <article class="card">
+          <h3>Dashboard</h3>
+          <p>Central hub for all library operations.</p>
+        </article>
+        <article class="card">
+          <h3>MySQL storage</h3>
+          <p>Persistent data with JDBC and MySQL Connector/J.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="stack">
+      <h2>Technology stack</h2>
+      <ul class="tags">
+        <li>Java (JDK 8+)</li>
+        <li>Java Swing</li>
+        <li>MySQL</li>
+        <li>Apache Ant / NetBeans</li>
+      </ul>
+    </section>
+
+    <section class="section" id="run-locally">
+      <h2>Run locally</h2>
+      <p class="note">This is a desktop app — it does not run in the browser. Clone the repo, set up MySQL, then compile and run from your machine.</p>
+      <ol class="steps">
+        <li>Install JDK 8+ and MySQL 5.7+</li>
+        <li>Create <code>library_db</code> and tables (see README in the repository)</li>
+        <li>Update database credentials in <code>java/Dashboard.java</code></li>
+        <li>Compile and run:</li>
+      </ol>
+      <pre class="code-block"><code># macOS / Linux
+javac -cp "lib/*:java" java/*.java -d build/classes
+java -cp "lib/*:build/classes" LoginPage</code></pre>
+      <p class="credentials">Default login: <code>admin</code> / <code>admin123</code> (change after first use)</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      <a href="https://github.com/lokeshpuma/Library_Management_System" target="_blank" rel="noopener noreferrer">Library Management System</a>
+      · MIT License
+    </p>
+  </footer>
+</body>
+</html>
